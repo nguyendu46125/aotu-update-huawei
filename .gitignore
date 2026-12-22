@@ -61,3 +61,4 @@ signing.properties
 .env*
 *.aab
 app/debug/
+!app/src/main/res/raw/google_roots_ca.pem
