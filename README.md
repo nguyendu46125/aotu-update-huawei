@@ -42,3 +42,7 @@ sh gradlew :app:testDebugUnitTest --tests "com.aurora.store.data.installer.SaiSp
 - Kiểm tra danh sách đen cục bộ trước khi lên hàng đợi. Nếu một tác vụ thêm vào hàng đợi lỗi, xử lý các app tiếp theo. Xem chi tiết trạng thái ở giao diện tải và thông báo của Aurora. Không có hộp tổng kết riêng của bản 1.1.
 - Xem README-Aurora.md, LICENSE, LICENSES và LICENSE-SAI. Các thay đổi tích hợp được cung cấp theo GPLv3. Đây là bản tùy chỉnh độc lập.
 - Đã chạy riêng bốn kiểm thử SaiSplitsTest trên JVM và biên dịch tài nguyên chính bằng AAPT2. Chưa kiểm thử Gradle đầy đủ, đăng nhập thực tế, Shizuku hoặc điện thoại Huawei.
+
+## Đóng góp
+
+Mọi người đều có thể [gửi pull request](CONTRIBUTING.md) để chủ kho duyệt.
