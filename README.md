@@ -1,6 +1,17 @@
-# Huawei Store Update • Aurora Store + SAI
+# Huawei Store Update
 
-Dự án Android Studio độc lập cho Android 10 trở lên. Mở đúng thư mục chứa tệp này. Đây là bản tùy chỉnh độc lập dựa trên Aurora Store và SAI, không phải sản phẩm chính thức của Huawei.
+[![Miễn phí](https://img.shields.io/badge/Mi%E1%BB%85n_ph%C3%AD-0A7A52)](https://github.com/nguyendu46125/aotu-update-huawei/releases/latest)
+[![Giấy phép GPL v3](https://img.shields.io/badge/License-GPL_v3-2454A6)](LICENSE)
+
+Huawei Store Update là ứng dụng **miễn phí, mã nguồn mở** giúp kiểm tra và cập nhật ứng dụng trên Huawei và các thiết bị Android 10 trở lên. Ứng dụng hỗ trợ cài APK chia nhỏ bằng mã nguồn SAI và cài nền khi Shizuku đang chạy và đã được cấp quyền.
+
+**[Tải bản mới nhất kèm Shizuku](https://github.com/nguyendu46125/aotu-update-huawei/releases/latest)**
+
+Đây là bản tùy chỉnh độc lập dựa trên Aurora Store và SAI, không phải sản phẩm chính thức của Huawei.
+
+## Giấy phép
+
+Bạn có thể sử dụng miễn phí, nghiên cứu, sửa đổi và chia sẻ mã nguồn theo các điều khoản của [GNU GPL v3](LICENSE). Phần mã tích hợp từ SAI giữ nguyên [giấy phép và các điều khoản bổ sung của SAI](LICENSES/SAI-GPL-3.0.txt). Shizuku được đóng gói riêng theo [Apache 2.0](https://github.com/RikkaApps/Shizuku/blob/v13.6.0/LICENSE).
 
 ## Tạo APK
  
@@ -40,7 +51,7 @@ sh gradlew :app:testDebugUnitTest --tests "com.aurora.store.data.installer.SaiSp
 - AuroraStore-master.zip, commit 425156ec0f96de17a07e97a3fee2735b54cff172, phiên bản 4.8.6. Giữ tài khoản, giao diện Aurora, tra cứu Google Play, hàng đợi tải, kiểm tra chứng chỉ, trình cài và WorkManager. Tab Cập nhật mở đầu tiên. ID vn.may.market.debug cho debug. Tắt nguồn tự cập nhật chính ứng dụng từ APK Aurora chính thức. Giữ bộ lọc mặc định của Aurora, bao gồm loại ứng dụng F-Droid.
 - SAI-master.zip, commit 55505d231b1390e824d1cc0c8f4fa35fd4677105. Bốn lớp Java nguyên bản dưới app/src/main/java/com/aefyr/sai/model. SaiSplits.kt chuyển logic ghi từng phần của RootlessSaiPackageInstaller sang Kotlin. SessionInstaller và ShizukuInstaller dùng chung nguồn này để truyền dữ liệu trực tiếp từ bản tải nội bộ của chính ứng dụng. Không mở giao diện SAI, không quét Download.
 - Kiểm tra danh sách đen cục bộ trước khi lên hàng đợi. Nếu một tác vụ thêm vào hàng đợi lỗi, xử lý các app tiếp theo. Xem chi tiết trạng thái ở giao diện tải và thông báo của Aurora. Không có hộp tổng kết riêng của bản 1.1.
-- Xem README-Aurora.md, LICENSE, LICENSES và LICENSE-SAI. Các thay đổi tích hợp được cung cấp theo GPLv3. Đây là bản tùy chỉnh độc lập.
+- Xem [tài liệu Aurora Store](README-Aurora.md) và [các giấy phép thành phần](LICENSES/).
 - Đã chạy riêng bốn kiểm thử SaiSplitsTest trên JVM và biên dịch tài nguyên chính bằng AAPT2. Chưa kiểm thử Gradle đầy đủ, đăng nhập thực tế, Shizuku hoặc điện thoại Huawei.
 
 ## Đóng góp
