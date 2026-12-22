@@ -1,0 +1,7 @@
+<!--
+  ~ SPDX-FileCopyrightText: 2021 Aurora OSS
+  ~ SPDX-License-Identifier: GPL-3.0-or-later
+  -->
+<paths>
+    <cache-path name="apk_downloads" path="Downloads/" />
+</paths>
